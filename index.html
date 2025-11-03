@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .relative-box{
+            position: relative;
+           /* top: 200px;
+            left: 300px;*/
+            background-color: lightblue;
+            width: 330px;
+            height: 100px;
+            text-align: center;
+        }
+
+        .absolute-box{
+            position: absolute;
+            top: 0px;
+            right: 0px;
+            background-color: lightsalmon;
+            width: 80px;
+            height: 60px;
+            text-align: center;
+        }
+        .fixed-box{
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: green;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+        }
+        .header{
+            position: sticky;
+            top: 0px;
+            background-color: lightseagreen;
+            padding: 20px;
+        }
+        .content{
+            height: 2000px;
+            background: linear-gradient(white, lightblue);
+        }
+    </style>
+</head>
+<body>
+    <h1>Position: Relative Example</h1>
+    <h1>Position: Absolute Example</h1>
+    <div class="relative-box"><div class="absolute-box">Absolute Box</div></div>
+
+    <h1>Position: Fixed</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <p style="margin-top: 1500px;">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Praesentium voluptates soluta magnam ad veniam voluptas unde ea commodi, </p>
+    <div class="fixed-box">Fixed Box</div>
+
+    <h1>Position: Sticky</h1>
+    <div class="header">Lorem ipsum dolor sit amet.</div>
+    <div class="content">
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quod, ratione ea. Aspernatur culpa laboriosam modi sapiente, cumque sit, distinctio,</p>
+    </div>
+</body>
+</html>
